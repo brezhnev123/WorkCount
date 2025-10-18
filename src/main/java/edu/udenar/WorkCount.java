@@ -25,7 +25,7 @@ public class WorkCount {
          */
         FileInputFormat.addInputPath(job, new Path(args[0]));
         FileOutputFormat.setOutputPath(job, new Path(args[1]));
-        
+
         job.setMapperClass(WCMapper.class);
         job.setReducerClass(WCReducer.class);
         job.setOutputKeyClass(Text.class);
